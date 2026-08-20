@@ -1,0 +1,22 @@
+p {
+  font-family: verdana;
+}
+h2 {
+  font-family: impact;
+  color: blue;
+}
+.change {
+  font-family: "Arial Narrow Bold";
+  font-size: 20pt;
+  color: green;
+}
+.item {
+  background-color: blanchedalmond;
+  margin: 24px;
+  padding: 30px;
+  border: 10pt solid red;
+}
+.button {
+  background-color: green;
+  color: white;
+}
